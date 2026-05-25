@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Auto Reject Calls</string>
+    <string name="widget_description">Control call blocking from your home screen</string>
+</resources>
